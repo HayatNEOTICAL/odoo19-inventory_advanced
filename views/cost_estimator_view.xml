@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="cost_estimator_list_view" model="ir.ui.view">
+        <field name="name">cost estimator list view</field>
+        <field name="model">stock.cost.estimator</field>
+        <field name="arch" type="xml">
+            <list string="Cost Estimator">
+                <field name="product_id" />
+                <field name="qty" />
+                <field name="cost_price" />
+                <field name="total_cost" />
+            </list>
+        </field>
+    </record>
+
+    <record id="cost_estimator_form_view" model="ir.ui.view">
+        <field name="name">cost.estimator.form.view</field>
+        <field name="model">stock.cost.estimator</field>
+        <field name="arch" type="xml">
+            <form string="Cost Estimator">
+                <sheet>
+                    <group class="Cost_Estimator">
+                        <field name="product_id"/>
+                        <field name="qty" />
+                        <field name="cost_price" />
+                        <field name="total_cost" />
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+</odoo>

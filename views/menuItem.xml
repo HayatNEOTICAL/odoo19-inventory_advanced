@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <menuitem
+        id="inventory_advanced_child"
+        name="Stock Estimator"
+        parent="stock.menu_stock_root"
+        sequence="105"
+        action="inventory_advanced.action_cost_estimator"/>
+
+</odoo>
